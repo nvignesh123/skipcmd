@@ -1,0 +1,5 @@
+skipcmd implements a python based infra to get timestamps of hashes from a set of input files and calculates whether a cmd needs to be rerun from last time similar to Makefile's target calculation
+
+Usage:
+    skipcmd.py -task <taskname> <cmd>
+    skipcmd.py -task palladium_frontend make xrun VAL=1
